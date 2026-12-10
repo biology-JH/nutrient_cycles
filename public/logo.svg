@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Nutrient cycles mark: two arrows forming a loop around C and N">
+  <rect width="160" height="160" rx="36" fill="#17342c"/>
+  <path d="M116 62A46 46 0 0 0 44 62" fill="none" stroke="#d2a557" stroke-width="9" stroke-linecap="round"/>
+  <path d="M44 98a46 46 0 0 0 72 0" fill="none" stroke="#f8f4e7" stroke-width="9" stroke-linecap="round"/>
+  <path d="M106 50l14 12-18 4" fill="none" stroke="#d2a557" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 110L40 98l18-4" fill="none" stroke="#f8f4e7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#f8f4e7">C·N</text>
+</svg>

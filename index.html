@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17342c" />
+    <meta name="description" content="An interactive Cambridge IGCSE Biology 0610 lesson on 19.3 Nutrient cycles: the carbon cycle (Core 19.3.1) and the nitrogen cycle with microorganisms (Extended 19.3.2–19.3.3), with simulations, animations and bilingual key terms." />
+    <title>Nutrient Cycles | Biology 19.3</title>
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261210a" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the lesson</a>
+
+    <header class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">BIOLOGY 19.3 · CAMBRIDGE IGCSE 0610</p>
+        <h1>Nutrient<br />cycles</h1>
+        <p class="hero-lede">Carbon and nitrogen never run out. They change hands — leaf, animal, soil, air — and come round again.</p>
+        <div class="hero-meta">
+          <span>Part 1 · Core 19.3.1</span>
+          <span>Part 2 · Extended 19.3.2–19.3.3</span>
+          <span id="hero-stops">19 stops to explore</span>
+        </div>
+        <a class="hero-link" href="#part-one">Begin with the starter <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-molecules" aria-hidden="true">
+        <span class="molecule m-co2">CO<sub>2</sub></span>
+        <span class="molecule m-n2">N<sub>2</sub></span>
+        <span class="molecule m-no3">NO<sub>3</sub><sup>−</sup></span>
+        <span class="molecule m-nh4">NH<sub>4</sub><sup>+</sup></span>
+        <svg class="hero-orbit" viewBox="0 0 520 520">
+          <circle cx="260" cy="260" r="200" />
+          <circle cx="260" cy="260" r="150" />
+          <circle cx="260" cy="260" r="7" class="orbit-dot" />
+          <circle cx="260" cy="60" r="4" class="orbit-dot" />
+          <circle cx="436" cy="360" r="4" class="orbit-dot" />
+        </svg>
+      </div>
+      <p class="visually-hidden">Full-width background image: the Earth seen from space.</p>
+    </header>
+
+    <nav class="jump-nav" aria-label="Lesson navigation">
+      <div class="jump-links">
+        <a href="#part-one">Part 1</a>
+        <a href="#key-terms">Key terms</a>
+        <a href="#part-two">Part 2</a>
+        <a href="#carbon-sim">Carbon lab</a>
+        <a href="#nitrogen-sim">Nitrogen lab</a>
+        <a href="#microbe-match">Microbes</a>
+        <a href="#plenary-two">Plenary</a>
+      </div>
+      <div class="nav-progress" aria-live="polite">
+        <span class="nav-progress-text" id="nav-progress-text">0 of 19 stops</span>
+        <span class="nav-progress-track"><span class="nav-progress-bar" id="nav-progress-bar"></span></span>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="lesson-part" id="part-one" aria-labelledby="part-one-title">
+        <div class="part-heading">
+          <p class="eyebrow">PART 1 · CORE OBJECTIVE 19.3.1</p>
+          <h2 id="part-one-title">Follow the carbon</h2>
+          <p>One Core objective, eight stops and a working model of the atmosphere.</p>
+        </div>
+
+        <section class="starter feature-panel" aria-labelledby="starter-one-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · FOLLOW THE ATOM</p>
+            <h3 id="starter-one-title">A carbon atom’s journey</h3>
+            <p>One carbon atom is inside an oak leaf. Trace where it came from, and decide where it goes next.</p>
+            <div id="starter-carbon" class="journey" aria-live="polite"></div>
+          </div>
+          <figure class="image-frame starter-image">
+            <img src="/ppt-assets/oak-leaf.png" alt="A single green oak leaf against a white background" />
+            <figcaption>An oak leaf · built from carbon dioxide, water and light</figcaption>
+          </figure>
+        </section>
+
+        <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
+          <div class="section-heading">
+            <p class="section-kicker">A QUICK LANGUAGE GUIDE</p>
+            <h3 id="glossary-title">16 key terms · English and 繁體中文</h3>
+            <p>Read across each row: English term, Traditional Chinese, English term, Traditional Chinese. Then flip the cards below to test yourself.</p>
+          </div>
+          <div class="glossary-scroll" tabindex="0" aria-label="Scrollable four-column key-term table">
+            <table>
+              <thead><tr><th>Keyword</th><th>繁體中文</th><th>Keyword</th><th>繁體中文</th></tr></thead>
+              <tbody id="key-term-rows"></tbody>
+            </table>
+          </div>
+          <div class="flash-head">
+            <h4>Flash-card drill</h4>
+            <button class="mini-button" id="shuffle-terms" type="button">Shuffle the deck</button>
+          </div>
+          <div class="flash-deck" id="flash-deck"></div>
+          <p class="translation-note">More terms appear beside the stops: protein 蛋白質 · amino acid 氨基酸 · chlorophyll 葉綠素 · active transport 主動運輸 · root nodule 根瘤 · urea 尿素 · microorganism 微生物 · algal bloom 藻華.</p>
+        </section>
+
+        <section class="objectives-panel" aria-labelledby="objectives-one-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · CORE 19.3.1</p>
+          <h3 id="objectives-one-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Describe the carbon cycle, limited to photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</p></div>
+            <div><h4>Why</h4><p>Explain why carbon must be recycled so organisms can keep building molecules — and what happens when stored carbon is released.</p></div>
+            <div><h4>How</h4><p>Trace a carbon atom, label the six processes on a cycle diagram, and model how daylight, plants and burning change atmospheric CO₂.</p></div>
+          </div>
+        </section>
+
+        <section class="coverage-panel" id="coverage" aria-labelledby="coverage-title">
+          <div class="section-heading">
+            <p class="section-kicker">SYLLABUS COVERAGE · EVERY POINT, LABELLED</p>
+            <h3 id="coverage-title">Core and Extended, side by side</h3>
+            <p>Cambridge 0610 (2026–2028) lists one Core objective and two Supplement objectives for 19.3. This lesson marks Supplement as Extended, quotes the official wording and links every requirement to the stop that teaches it.</p>
+          </div>
+          <div class="coverage-scroll">
+            <table class="coverage-table">
+              <colgroup><col class="c-code" /><col class="c-scope" /><col class="c-req" /><col class="c-where" /><col class="c-prog" /></colgroup>
+              <thead><tr><th>Code</th><th>Scope</th><th>What the syllabus asks for</th><th>Taught in</th><th>Progress</th></tr></thead>
+              <tbody>
+                <tr data-covers="1,2,3,4,5,6,7,8">
+                  <td><strong>19.3.1</strong></td>
+                  <td><span class="scope-tag">Core</span></td>
+                  <td>Describe the carbon cycle, limited to: photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</td>
+                  <td><a href="#point-1">Stops 01–08</a></td>
+                  <td class="coverage-status" data-status>0 / 8</td>
+                </tr>
+                <tr data-covers="9,10,11,12,13,14,15,16,18">
+                  <td><strong>19.3.2</strong></td>
+                  <td><span class="scope-tag extended">Extended</span><br /><small>Supplement</small></td>
+                  <td>Describe the nitrogen cycle with reference to:
+                    <ul class="coverage-list">
+                      <li><a href="#point-14">decomposition of plant and animal protein to ammonium ions</a></li>
+                      <li><a href="#point-15">nitrification</a></li>
+                      <li><a href="#point-10">nitrogen fixation by lightning and bacteria</a></li>
+                      <li><a href="#point-11">absorption of nitrate ions by plants</a></li>
+                      <li><a href="#point-11">production of amino acids and proteins</a></li>
+                      <li><a href="#point-12">feeding and digestion of proteins</a></li>
+                      <li><a href="#point-13">deamination</a></li>
+                      <li><a href="#point-16">denitrification</a></li>
+                    </ul>
+                  </td>
+                  <td><a href="#point-9">Stops 09–18</a></td>
+                  <td class="coverage-status" data-status>0 / 9</td>
+                </tr>
+                <tr data-covers="17">
+                  <td><strong>19.3.3</strong></td>
+                  <td><span class="scope-tag extended">Extended</span><br /><small>Supplement</small></td>
+                  <td>State the roles of microorganisms in the nitrogen cycle, limited to: decomposition, nitrification, nitrogen fixation and denitrification.</td>
+                  <td><a href="#point-17">Stop 17</a></td>
+                  <td class="coverage-status" data-status>0 / 1</td>
+                </tr>
+                <tr class="coverage-extra" data-covers="19">
+                  <td><strong>20.3.4</strong></td>
+                  <td><span class="scope-tag extra">Extra</span><br /><small>Application</small></td>
+                  <td>Explain the process of eutrophication of water — a Supplement point from Chapter 20, applied here to the nitrogen cycle.</td>
+                  <td><a href="#point-19">Stop 19</a></td>
+                  <td class="coverage-status" data-status>0 / 1</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="sequence-heading">
+          <p class="section-kicker">SYLLABUS SEQUENCE · CORE 19.3.1</p>
+          <h3>Eight stops through the carbon cycle</h3>
+          <p>Each card follows one part of the Core objective and ends with two or three self-checks. Answer them to light up the stop.</p>
+        </div>
+        <div id="core-points" class="point-list" aria-label="Core lesson stops 1 to 8"></div>
+
+        <section class="lab-panel" id="carbon-sim" aria-labelledby="carbon-sim-title">
+          <div class="lab-heading">
+            <p class="section-kicker">SIMULATION · CORE 19.3.1</p>
+            <h3 id="carbon-sim-title">The carbon cycle control room</h3>
+            <p>Change the sunlight, the number of plants and animals, and the amount of fossil fuel burned. Watch carbon atoms move and the atmospheric CO₂ reading respond. Nothing here is to scale — the pattern is what matters.</p>
+          </div>
+          <div class="lab-stage">
+            <div class="sim-frame">
+              <svg id="carbon-svg" viewBox="0 0 960 600" role="img" aria-labelledby="carbon-svg-title carbon-svg-desc">
+                <title id="carbon-svg-title">Animated carbon cycle scene</title>
+                <desc id="carbon-svg-desc">Carbon atoms move from the atmosphere into a tree by photosynthesis, into a rabbit and fox by feeding, and back to the atmosphere by respiration and decomposition. Fossil fuels underground release carbon dioxide through a power station chimney.</desc>
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#cfe4e8" />
+                    <stop offset="100%" stop-color="#eef3ea" />
+                  </linearGradient>
+                  <marker id="arrow-carbon" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#5c7a6d" />
+                  </marker>
+                </defs>
+                <rect class="sky" x="0" y="0" width="960" height="600" fill="url(#skyGrad)" />
+                <g class="sun-group">
+                  <circle class="sun" cx="820" cy="96" r="34" />
+                  <g class="sun-rays"><line x1="820" y1="38" x2="820" y2="20" /><line x1="820" y1="154" x2="820" y2="172" /><line x1="762" y1="96" x2="744" y2="96" /><line x1="878" y1="96" x2="896" y2="96" /><line x1="779" y1="55" x2="766" y2="42" /><line x1="861" y1="137" x2="874" y2="150" /><line x1="861" y1="55" x2="874" y2="42" /><line x1="779" y1="137" x2="766" y2="150" /></g>
+                  <path class="moon" d="M 836 70 A 38 38 0 1 0 836 126 A 30 30 0 1 1 836 70 Z" />
+                </g>
+                <g class="clouds">
+                  <ellipse cx="170" cy="86" rx="54" ry="20" />
+                  <ellipse cx="205" cy="76" rx="38" ry="18" />
+                  <ellipse cx="470" cy="60" rx="46" ry="16" />
+                  <ellipse cx="500" cy="52" rx="30" ry="14" />
+                </g>
+
+                <g class="tree">
+                  <rect class="trunk" x="230" y="320" width="28" height="140" rx="8" />
+                  <circle class="canopy c1" cx="244" cy="286" r="74" />
+                  <circle class="canopy c2" cx="196" cy="322" r="50" />
+                  <circle class="canopy c3" cx="292" cy="322" r="52" />
+                  <circle class="canopy c4" cx="244" cy="246" r="46" />
+                </g>
+
+                <g class="ground">
+                  <rect x="0" y="452" width="960" height="148" fill="#8a7355" />
+                  <rect x="0" y="452" width="960" height="22" fill="#5f7f4f" />
+                  <g class="grass-tufts" aria-hidden="true">
+                    <path d="M60 452 l6 -22 l6 22" /><path d="M120 452 l5 -18 l5 18" /><path d="M330 452 l6 -20 l6 20" /><path d="M700 452 l5 -18 l5 18" /><path d="M900 452 l6 -22 l6 22" />
+                  </g>
+                  <g class="decomposers" aria-hidden="true">
+                    <circle cx="340" cy="486" r="4" /><circle cx="352" cy="492" r="3" /><circle cx="334" cy="494" r="3" />
+                    <circle cx="540" cy="488" r="4" /><circle cx="552" cy="494" r="3" /><circle cx="534" cy="496" r="3" />
+                    <path d="M362 486 q0 -14 10 -14 q10 0 10 14 z" class="mushroom" />
+                    <path d="M560 490 q0 -12 9 -12 q9 0 9 12 z" class="mushroom" />
+                  </g>
+                  <g class="fossil-layer">
+                    <rect x="40" y="528" width="880" height="52" rx="18" />
+                    <ellipse cx="150" cy="554" rx="26" ry="9" /><ellipse cx="250" cy="548" rx="20" ry="7" /><ellipse cx="700" cy="556" rx="28" ry="9" /><ellipse cx="800" cy="548" rx="18" ry="6" />
+                  </g>
+                </g>
+
+                <g class="animal rabbit" id="animal-rabbit">
+                  <ellipse cx="424" cy="444" rx="24" ry="17" fill="#b9a58c" />
+                  <circle cx="446" cy="428" r="12" fill="#c8b49b" />
+                  <path d="M441 418 q-4 -18 3 -18 q7 0 5 18" fill="#b9a58c" />
+                  <path d="M449 418 q-2 -16 4 -16 q6 0 3 16" fill="#b9a58c" />
+                  <circle cx="450" cy="427" r="2" fill="#3c332a" />
+                  <ellipse cx="404" cy="450" rx="6" ry="4" fill="#efe7da" />
+                </g>
+                <g class="animal fox" id="animal-fox">
+                  <ellipse cx="626" cy="444" rx="30" ry="18" fill="#c26a3f" />
+                  <circle cx="654" cy="428" r="13" fill="#c26a3f" />
+                  <path d="M646 418 l-4 -16 l12 8 z" fill="#a9532d" />
+                  <path d="M660 416 l2 -16 l8 12 z" fill="#a9532d" />
+                  <path d="M600 440 q-22 -4 -26 -16 q18 2 30 8 z" fill="#efe7da" />
+                  <circle cx="658" cy="427" r="2" fill="#2f2721" />
+                  <rect x="612" y="456" width="6" height="10" rx="2" fill="#8f4b2a" />
+                  <rect x="636" y="456" width="6" height="10" rx="2" fill="#8f4b2a" />
+                </g>
+
+                <g class="factory">
+                  <rect x="742" y="372" width="126" height="82" rx="6" fill="#7c8378" />
+                  <rect x="758" y="390" width="26" height="24" rx="3" fill="#f2d38b" />
+                  <rect x="798" y="390" width="26" height="24" rx="3" fill="#f2d38b" />
+                  <rect x="838" y="390" width="18" height="64" rx="3" fill="#5e655c" />
+                  <rect x="848" y="292" width="22" height="82" rx="4" fill="#5e655c" />
+                  <rect x="844" y="286" width="30" height="12" rx="3" fill="#4a5049" />
+                  <g class="smoke" aria-hidden="true">
+                    <circle cx="860" cy="268" r="12" /><circle cx="872" cy="246" r="16" /><circle cx="858" cy="220" r="20" />
+                  </g>
+                </g>
+
+                <g class="carbon-paths" fill="none" stroke="#5c7a6d" stroke-width="2.5" stroke-dasharray="7 8" opacity="0.55">
+                  <path id="path-photo" d="M 790 150 C 660 210, 420 190, 292 262" marker-end="url(#arrow-carbon)" />
+                  <path id="path-resp-plant" d="M 250 268 C 340 180, 520 128, 700 118" marker-end="url(#arrow-carbon)" />
+                  <path id="path-feed-1" d="M 300 344 C 340 392, 380 428, 404 438" marker-end="url(#arrow-carbon)" />
+                  <path id="path-feed-2" d="M 470 446 C 510 448, 555 448, 598 446" marker-end="url(#arrow-carbon)" />
+                  <path id="path-resp-animal" d="M 440 428 C 470 330, 560 220, 640 156" marker-end="url(#arrow-carbon)" />
+                  <path id="path-decomp" d="M 350 492 C 380 386, 480 268, 560 172" marker-end="url(#arrow-carbon)" />
+                  <path id="path-fossil" d="M 300 486 C 300 512, 268 532, 232 548" marker-end="url(#arrow-carbon)" />
+                  <path id="path-combust" d="M 820 548 C 840 480, 856 430, 860 382" marker-end="url(#arrow-carbon)" />
+                  <path id="path-smoke" d="M 862 282 C 820 236, 762 196, 704 166" marker-end="url(#arrow-carbon)" />
+                </g>
+
+                <g class="sim-labels" aria-hidden="true">
+                  <text x="676" y="150">Photosynthesis</text>
+                  <text x="548" y="112">Respiration</text>
+                  <text x="366" y="418">Feeding</text>
+                  <text x="384" y="330">Decomposition</text>
+                  <text x="190" y="516">Fossil fuel</text>
+                  <text x="770" y="330">Combustion</text>
+                </g>
+
+                <g id="carbon-particles"></g>
+              </svg>
+              <p class="sim-reading" id="sim-reading">Daylight: photosynthesis is removing CO₂. Respiration is adding it.</p>
+            </div>
+
+            <aside class="sim-side" aria-label="Carbon cycle controls and readings">
+              <div class="co2-meter">
+                <p class="meter-label">Atmospheric CO₂</p>
+                <p class="meter-value"><span id="co2-value">400</span><span class="meter-unit">ppm</span></p>
+                <div class="meter-track"><span class="meter-fill" id="co2-fill"></span></div>
+                <p class="meter-trend" id="co2-trend">steady</p>
+              </div>
+              <p class="chart-caption">Atmospheric CO₂, live</p>
+              <canvas id="co2-chart" width="320" height="90" aria-label="Line chart of atmospheric carbon dioxide over time"></canvas>
+              <div class="sim-buttons">
+                <button class="action-button" id="sim-play" type="button">Pause</button>
+                <button class="action-button ghost" id="sim-reset" type="button">Reset</button>
+              </div>
+            </aside>
+          </div>
+
+          <div class="sim-controls" role="group" aria-label="Carbon cycle simulation controls">
+            <div class="control">
+              <label for="sun-slider">Sunlight <output id="sun-out" for="sun-slider">80%</output></label>
+              <input id="sun-slider" type="range" min="0" max="100" value="80" step="10" />
+            </div>
+            <div class="control">
+              <label for="plant-slider">Plants <output id="plant-out" for="plant-slider">3</output></label>
+              <input id="plant-slider" type="range" min="1" max="5" value="3" step="1" />
+            </div>
+            <div class="control">
+              <label for="animal-slider">Animals <output id="animal-out" for="animal-slider">2</output></label>
+              <input id="animal-slider" type="range" min="0" max="4" value="2" step="1" />
+            </div>
+            <div class="control">
+              <label for="burn-slider">Burning fossil fuels <output id="burn-out" for="burn-slider">20%</output></label>
+              <input id="burn-slider" type="range" min="0" max="100" value="20" step="10" />
+            </div>
+            <button class="action-button day-toggle" id="day-night" type="button" aria-pressed="false">
+              <span class="icon-sun" aria-hidden="true"></span>Switch to night
+            </button>
+          </div>
+          <ul class="notice-list">
+            <li><strong>Try this:</strong> switch to night. Photosynthesis stops, but respiration carries on — the CO₂ reading climbs.</li>
+            <li><strong>Try this:</strong> put burning at 100% and plants at 1. The cycle can no longer keep up.</li>
+            <li><strong>Remember:</strong> a real carbon atom may spend seconds in the air and millions of years underground.</li>
+          </ul>
+        </section>
+
+        <section class="lab-panel builder-panel" id="carbon-builder" aria-labelledby="carbon-builder-title">
+          <div class="lab-heading">
+            <p class="section-kicker">INTERACTIVE EXERCISE · CORE 19.3.1</p>
+            <h3 id="carbon-builder-title">Build the carbon cycle</h3>
+            <p>Start at the top: photosynthesis takes carbon out of the air. Choose a process chip, then click the numbered gap where it belongs — the arrows run clockwise.</p>
+          </div>
+          <div class="cycle-builder" id="cycle-builder">
+            <svg class="cycle-ring" viewBox="0 0 800 800" aria-hidden="true">
+              <defs><marker id="ring-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a9bfa5" /></marker></defs>
+              <circle cx="400" cy="400" r="268" class="ring-track" />
+              <g id="ring-segments"></g>
+            </svg>
+            <div class="cycle-slots" id="cycle-slots"></div>
+            <div class="cycle-hub" aria-hidden="true"><span>C</span><small>cycle</small></div>
+          </div>
+          <div class="chip-bank" id="chip-bank" role="group" aria-label="Carbon cycle process chips"></div>
+          <p class="builder-feedback" id="builder-feedback" aria-live="polite">Pick a chip to begin.</p>
+          <div class="builder-actions">
+            <button class="action-button ghost" id="builder-reset" type="button">Start again</button>
+          </div>
+        </section>
+
+        <section class="video-panel" id="core-video" aria-labelledby="core-video-title">
+          <div>
+            <p class="section-kicker">VIDEO RECAP · CORE 19.3.1</p>
+            <h3 id="core-video-title">The carbon cycle in under four minutes</h3>
+            <p>This Cambridge IGCSE Biology 0610 topic 19.3 review by IGBioComplete follows carbon from photosynthesis through feeding, fossilisation, respiration, decomposition and combustion. The clip runs from 0:24 to 2:19; the full video also covers the nitrogen cycle.</p>
+            <p><a href="https://www.youtube.com/watch?v=E0ym8J04GQ8&amp;t=24s" target="_blank" rel="noreferrer">Open the full topic 19.3 video · IGBioComplete</a></p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=24&amp;end=139&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the carbon cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <section class="plenary-panel" id="plenary-one" aria-labelledby="plenary-one-title">
+          <p class="section-kicker">PART 1 · PLENARY</p>
+          <h3 id="plenary-one-title">Exit ticket · close the carbon loop</h3>
+          <div class="plenary-questions">
+            <details><summary>1 · Name the only process in the carbon cycle that removes CO₂ from the atmosphere.</summary><p>Photosynthesis. Carbon dioxide diffuses into leaves and is fixed into glucose; every other listed process releases carbon.</p></details>
+            <details><summary>2 · A forest is in darkness. Which process still adds CO₂ to the air, and why?</summary><p>Respiration. Photosynthesis has stopped without light, but plants, animals and decomposers continue to respire.</p></details>
+            <details><summary>3 · Explain why burning fossil fuels adds carbon that had been out of circulation for millions of years.</summary><p>Fossil fuels formed from organisms buried in low-oxygen conditions; heat and pressure stored their carbon underground. Combustion returns that stored carbon to the atmosphere as CO₂, much faster than the cycle can remove it.</p></details>
+          </div>
+          <div class="confidence" data-confidence="core">
+            <p class="confidence-q">How confident are you about the carbon cycle?</p>
+            <div class="confidence-options">
+              <button type="button" data-level="secure">I can explain it</button>
+              <button type="button" data-level="almost">Almost there</button>
+              <button type="button" data-level="help">I need help</button>
+            </div>
+            <p class="confidence-reply" aria-live="polite"></p>
+          </div>
+        </section>
+      </section>
+
+      <section class="lesson-part extended-part" id="part-two" aria-labelledby="part-two-title">
+        <div class="part-heading">
+          <p class="eyebrow">PART 2 · EXTENDED OBJECTIVES 19.3.2–19.3.3</p>
+          <h2 id="part-two-title">Unlock the nitrogen</h2>
+          <p class="official-label">Cambridge labels these objectives “Supplement”; this lesson marks them Extended (Supplement).</p>
+        </div>
+
+        <section class="starter feature-panel starter-two" aria-labelledby="starter-two-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · THE 78% PROBLEM</p>
+            <h3 id="starter-two-title">Plenty of nitrogen, none of it usable</h3>
+            <p>Air is about 78% nitrogen gas. A plant can starve in the middle of it. Decide what the plant can actually absorb — and who unlocks the rest.</p>
+            <div id="starter-nitrogen" class="journey" aria-live="polite"></div>
+          </div>
+          <figure class="image-frame starter-image">
+            <img src="/ppt-assets/lightning-field.jpg" alt="Lightning striking a field beneath a storm cloud" />
+            <figcaption>Lightning over farmland · one natural way to fix nitrogen</figcaption>
+          </figure>
+        </section>
+
+        <section class="objectives-panel extended-objectives" aria-labelledby="objectives-two-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · EXTENDED (SUPPLEMENT) 19.3.2–19.3.3</p>
+          <h3 id="objectives-two-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Describe the nitrogen cycle through its eight bullet points, and state the roles of microorganisms in decomposition, nitrification, nitrogen fixation and denitrification.</p></div>
+            <div><h4>Why</h4><p>Explain why 78% of the air is unusable to plants, how nitrogen reaches proteins, and why soil conditions change the nitrate supply.</p></div>
+            <div><h4>How</h4><p>Trace nitrogen conversions, link each step to its microbe, and predict the effect of waterlogging, drainage and fertiliser.</p></div>
+          </div>
+        </section>
+
+        <div class="sequence-heading">
+          <p class="section-kicker">SYLLABUS SEQUENCE · EXTENDED 19.3.2–19.3.3</p>
+          <h3>Eleven stops round the nitrogen loop</h3>
+          <p>Each card names the exact syllabus bullet it covers. The numbers continue from Part 1.</p>
+        </div>
+        <div id="extended-points" class="point-list" aria-label="Extended lesson stops 9 to 19"></div>
+
+        <section class="lab-panel" id="nitrogen-sim" aria-labelledby="nitrogen-sim-title">
+          <div class="lab-heading">
+            <p class="section-kicker">SIMULATION · EXTENDED 19.3.2–19.3.3</p>
+            <h3 id="nitrogen-sim-title">The nitrogen cycle explorer</h3>
+            <p>Click any arrow to see the conversion, the microorganisms responsible and the conditions they need. Then drain or waterlog the soil and watch the nitrate reading change.</p>
+          </div>
+          <div class="lab-stage nitrogen-stage">
+            <p class="swipe-hint">Swipe the diagram sideways to see every process →</p>
+            <div class="sim-frame nitrogen-frame">
+              <svg id="nitrogen-svg" viewBox="0 0 960 620" role="img" aria-labelledby="nitrogen-svg-title nitrogen-svg-desc">
+                <title id="nitrogen-svg-title">Interactive nitrogen cycle diagram</title>
+                <desc id="nitrogen-svg-desc">Nitrogen gas in the atmosphere is fixed into ammonium by bacteria or into nitrate by lightning. Ammonium is nitrified to nitrite then nitrate, which plants absorb to make proteins. Animals gain proteins by feeding and release nitrogen as urea by deamination. Decomposers return ammonium to the soil, and denitrifying bacteria return nitrogen gas to the air.</desc>
+                <defs>
+                  <marker id="arrow-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" /></marker>
+                </defs>
+                <rect x="0" y="0" width="960" height="620" rx="18" fill="#f2f5ec" />
+
+                <g class="n-arrows" fill="none" stroke-width="4" color="#7c8f7e">
+                  <path id="arrow-fixation" class="n-arrow" d="M 392 96 C 230 105, 70 150, 50 240 C 30 330, 80 400, 160 426" marker-end="url(#arrow-n)" data-process="fixation" />
+                  <path id="arrow-lightning" class="n-arrow lightning" d="M 572 96 C 660 170, 760 310, 730 424" marker-end="url(#arrow-n)" data-process="lightning" stroke-dasharray="10 10" />
+                  <path id="arrow-nitrification1" class="n-arrow" d="M 274 462 L 396 462" marker-end="url(#arrow-n)" data-process="nitrification" />
+                  <path id="arrow-nitrification2" class="n-arrow" d="M 542 462 L 634 462" marker-end="url(#arrow-n)" data-process="nitrification" />
+                  <path id="arrow-absorption" class="n-arrow" d="M 676 430 C 560 372, 360 330, 236 308" marker-end="url(#arrow-n)" data-process="absorption" />
+                  <path id="arrow-feeding" class="n-arrow" d="M 236 258 C 380 168, 580 168, 726 258" marker-end="url(#arrow-n)" data-process="feeding" />
+                  <path id="arrow-deamination" class="n-arrow" d="M 818 316 C 900 380, 880 520, 574 544" marker-end="url(#arrow-n)" data-process="deamination" />
+                  <path id="arrow-decomposition" class="n-arrow" d="M 372 552 C 318 570, 250 540, 206 496" marker-end="url(#arrow-n)" data-process="decomposition" />
+                  <path id="arrow-denitrification" class="n-arrow denit" d="M 792 450 C 940 330, 900 140, 580 92" marker-end="url(#arrow-n)" data-process="denitrification" />
+                </g>
+
+                <g class="n-nodes">
+                  <g class="n-node node-gas" data-node="gas" tabindex="0" role="button" aria-label="Nitrogen gas in the atmosphere">
+                    <rect x="388" y="34" width="184" height="62" rx="16" />
+                    <text x="480" y="62" class="node-main">N₂</text>
+                    <text x="480" y="84" class="node-sub">in the air · 78%</text>
+                  </g>
+                  <g class="n-node node-plant" data-node="plant" tabindex="0" role="button" aria-label="Plant proteins">
+                    <rect x="64" y="240" width="172" height="70" rx="16" />
+                    <text x="150" y="270" class="node-main">Plant proteins</text>
+                    <text x="150" y="294" class="node-sub">made from nitrate</text>
+                  </g>
+                  <g class="n-node node-animal" data-node="animal" tabindex="0" role="button" aria-label="Animal proteins">
+                    <rect x="728" y="240" width="172" height="70" rx="16" />
+                    <text x="814" y="270" class="node-main">Animal proteins</text>
+                    <text x="814" y="294" class="node-sub">muscle, enzymes</text>
+                  </g>
+                  <g class="n-node node-ammonium" data-node="ammonium" tabindex="0" role="button" aria-label="Ammonium ions in the soil">
+                    <rect x="120" y="430" width="154" height="62" rx="16" />
+                    <text x="197" y="458" class="node-main">NH₄⁺</text>
+                    <text x="197" y="480" class="node-sub">ammonium</text>
+                  </g>
+                  <g class="n-node node-nitrite" data-node="nitrite" tabindex="0" role="button" aria-label="Nitrite ions in the soil">
+                    <rect x="396" y="430" width="146" height="62" rx="16" />
+                    <text x="469" y="458" class="node-main">NO₂⁻</text>
+                    <text x="469" y="480" class="node-sub">nitrite</text>
+                  </g>
+                  <g class="n-node node-nitrate" data-node="nitrate" tabindex="0" role="button" aria-label="Nitrate ions in the soil">
+                    <rect x="634" y="430" width="158" height="62" rx="16" />
+                    <text x="713" y="458" class="node-main">NO₃⁻</text>
+                    <text x="713" y="480" class="node-sub">absorbed by roots</text>
+                  </g>
+                  <g class="n-node node-dead" data-node="dead" tabindex="0" role="button" aria-label="Dead matter and urea">
+                    <rect x="372" y="522" width="204" height="70" rx="16" />
+                    <text x="474" y="552" class="node-main">Dead matter</text>
+                    <text x="474" y="576" class="node-sub">proteins, faeces, urine</text>
+                  </g>
+                </g>
+
+                <g class="n-labels">
+                  <g class="n-label" data-process="fixation" tabindex="0" role="button"><rect x="20" y="186" width="190" height="42" rx="21" /><text x="115" y="213">Nitrogen fixation</text></g>
+                  <g class="n-label" data-process="lightning" tabindex="0" role="button"><rect x="650" y="198" width="136" height="40" rx="20" /><text x="718" y="224">Lightning</text></g>
+                  <g class="n-label" data-process="nitrification" tabindex="0" role="button"><rect x="294" y="392" width="206" height="42" rx="21" /><text x="397" y="419">Nitrification</text></g>
+                  <g class="n-label" data-process="absorption" tabindex="0" role="button"><rect x="400" y="330" width="150" height="42" rx="21" /><text x="475" y="357">Absorption</text></g>
+                  <g class="n-label" data-process="feeding" tabindex="0" role="button"><rect x="366" y="150" width="236" height="42" rx="21" /><text x="484" y="177">Feeding &amp; digestion</text></g>
+                  <g class="n-label" data-process="deamination" tabindex="0" role="button"><rect x="760" y="360" width="186" height="42" rx="21" /><text x="853" y="387">Deamination</text></g>
+                  <g class="n-label" data-process="decomposition" tabindex="0" role="button"><rect x="186" y="556" width="150" height="42" rx="21" /><text x="261" y="583">Decomposition</text></g>
+                  <g class="n-label" data-process="denitrification" tabindex="0" role="button"><rect x="768" y="148" width="164" height="42" rx="21" /><text x="850" y="175">Denitrification</text></g>
+                </g>
+                <g id="nitrogen-particles"></g>
+              </svg>
+            </div>
+            <div class="n-dashboard">
+              <aside class="n-side" aria-label="Nitrogen cycle readings and soil controls">
+                <div class="soil-switch" role="group" aria-labelledby="soil-label">
+                  <p class="meter-label" id="soil-label">Soil condition</p>
+                  <div class="segmented">
+                    <button type="button" data-soil="drained" aria-pressed="true">Drained · aerobic</button>
+                    <button type="button" data-soil="waterlogged" aria-pressed="false">Waterlogged · anaerobic</button>
+                  </div>
+                </div>
+                <div class="co2-meter nitrate-meter">
+                  <p class="meter-label">Nitrate available to plants</p>
+                  <p class="meter-value"><span id="nitrate-value">62</span><span class="meter-unit">/ 100</span></p>
+                  <div class="meter-track"><span class="meter-fill" id="nitrate-fill"></span></div>
+                  <p class="meter-trend" id="nitrate-trend">steady</p>
+                </div>
+                <div class="soil-note" id="soil-note">Aerobic soil: nitrifying bacteria are active, so ammonium is converted to nitrate. Denitrification is slow.</div>
+                <div class="sim-buttons">
+                  <button class="action-button" id="n-play" type="button">Run the cycle</button>
+                  <button class="action-button ghost" id="n-reset" type="button">Reset</button>
+                </div>
+              </aside>
+              <div class="process-reader" id="process-reader" aria-live="polite">
+                <p class="reader-kicker">PROCESS READER</p>
+                <h4>Tap an arrow to explore a process</h4>
+                <p>Each arrow is one conversion in the nitrogen cycle. The label names the process; the reader explains the equation, the microorganisms and the conditions.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="lab-panel" id="microbe-match" aria-labelledby="microbe-title">
+          <div class="lab-heading">
+            <p class="section-kicker">INTERACTIVE EXERCISE · EXTENDED 19.3.3</p>
+            <h3 id="microbe-title">Microbe match</h3>
+            <p>Match each microorganism to its job in the nitrogen cycle. One card is a deliberate trap: it fixes nitrogen, but it is not a microorganism.</p>
+          </div>
+          <div class="match-board">
+            <div class="match-column" id="match-microbes" aria-label="Microorganism cards"></div>
+            <div class="match-column" id="match-jobs" aria-label="Job description cards"></div>
+          </div>
+          <p class="match-status" id="match-status" aria-live="polite">Choose a microorganism, then choose its job.</p>
+          <button class="action-button ghost" id="match-reset" type="button">Shuffle and restart</button>
+        </section>
+
+        <section class="lab-panel runoff-panel" id="runoff-lab" aria-labelledby="runoff-title">
+          <div class="lab-heading">
+            <p class="section-kicker">APPLICATION · FROM 20.3.4 (SUPPLEMENT)</p>
+            <h3 id="runoff-title">Fertiliser runoff lab</h3>
+            <p>Add fertiliser to the field, then make it rain. Follow the nitrate into the pond and watch what happens to the oxygen and the fish.</p>
+          </div>
+          <div class="runoff-stage">
+            <svg id="runoff-svg" viewBox="0 0 720 360" role="img" aria-labelledby="runoff-svg-title runoff-svg-desc">
+              <title id="runoff-svg-title">Fertiliser runoff and eutrophication scene</title>
+              <desc id="runoff-svg-desc">A farmed field treated with nitrate fertiliser slopes into a pond. Rain washes nitrate into the water, algae bloom, underwater plants die, decomposers use up oxygen and fish suffocate.</desc>
+              <defs>
+                <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6ea"/><stop offset="1" stop-color="#f2f6ec"/></linearGradient>
+                <linearGradient id="pond-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#82b7bd"/><stop offset="1" stop-color="#4c7f88"/></linearGradient>
+                <radialGradient id="sun-glow"><stop offset="0" stop-color="#f6d488" stop-opacity=".85"/><stop offset="1" stop-color="#f6d488" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect x="0" y="0" width="720" height="360" fill="url(#sky-grad)" />
+              <circle cx="600" cy="62" r="58" fill="url(#sun-glow)" />
+              <circle cx="600" cy="62" r="26" fill="#f2c35c" />
+              <g fill="#ffffff" opacity="0.85">
+                <ellipse cx="120" cy="62" rx="34" ry="16" /><ellipse cx="152" cy="54" rx="28" ry="18" /><ellipse cx="184" cy="64" rx="30" ry="14" />
+                <ellipse cx="330" cy="96" rx="26" ry="12" /><ellipse cx="356" cy="90" rx="22" ry="14" /><ellipse cx="382" cy="98" rx="24" ry="11" />
+              </g>
+              <path d="M0 226 Q90 186 190 222 T420 214 T560 222 L720 208 L720 252 L0 252 Z" fill="#c3d6bb" />
+              <path d="M0 238 Q140 208 300 236 T560 232 L720 226 L720 252 L0 252 Z" fill="#a9c49f" />
+              <g class="farmhouse" aria-hidden="true">
+                <rect x="62" y="196" width="44" height="30" fill="#b95f4a" />
+                <path d="M56 196 L84 176 L112 196 Z" fill="#8f4534" />
+                <rect x="74" y="208" width="10" height="18" fill="#f6f2e9" />
+                <rect x="112" y="182" width="16" height="44" rx="3" fill="#d9d2c3" />
+                <path d="M112 182 q8 -10 16 0" fill="#b9b09c" />
+              </g>
+              <path d="M0 250 L470 250 L470 360 L0 360 Z" fill="#8a7355" />
+              <path d="M0 250 L470 250 L470 268 L0 268 Z" fill="#5f7f4f" />
+              <g class="crop-rows" aria-hidden="true">
+                <path d="M30 250 l-5 -11 M30 250 v-15 M30 250 l5 -11 M75 250 l-5 -11 M75 250 v-15 M75 250 l5 -11 M120 250 l-5 -11 M120 250 v-15 M120 250 l5 -11 M165 250 l-5 -11 M165 250 v-15 M165 250 l5 -11 M210 250 l-5 -11 M210 250 v-15 M210 250 l5 -11 M255 250 l-5 -11 M255 250 v-15 M255 250 l5 -11 M300 250 l-5 -11 M300 250 v-15 M300 250 l5 -11 M345 250 l-5 -11 M345 250 v-15 M345 250 l5 -11 M390 250 l-5 -11 M390 250 v-15 M390 250 l5 -11 M425 250 l-5 -11 M425 250 v-15 M425 250 l5 -11" />
+              </g>
+              <path d="M430 268 C 500 250 600 246 720 236 L720 360 L430 360 Z" fill="url(#pond-grad)" />
+              <path d="M430 268 C 500 250 600 246 720 236" fill="none" stroke="#4e6b3f" stroke-width="6" />
+              <g class="ripples" aria-hidden="true" fill="none" stroke="#dceff0" stroke-width="2" opacity="0.55">
+                <path d="M470 300 q10 -4 20 0 t20 0" /><path d="M560 286 q12 -5 24 0 t24 0" /><path d="M636 320 q10 -4 20 0 t20 0" />
+              </g>
+              <g id="fertiliser-dots" class="fertiliser-dots" aria-hidden="true">
+                <circle cx="340" cy="256" r="3" /><circle cx="360" cy="260" r="3" /><circle cx="380" cy="255" r="3" /><circle cx="400" cy="261" r="3" /><circle cx="420" cy="256" r="3" /><circle cx="440" cy="262" r="3" />
+                <circle cx="350" cy="264" r="3" /><circle cx="370" cy="263" r="3" /><circle cx="390" cy="264" r="3" /><circle cx="410" cy="263" r="3" /><circle cx="430" cy="264" r="3" /><circle cx="450" cy="257" r="3" />
+              </g>
+              <g class="algae" id="algae-blobs" aria-hidden="true">
+                <circle cx="480" cy="300" r="0" /><circle cx="525" cy="292" r="0" /><circle cx="570" cy="305" r="0" /><circle cx="615" cy="290" r="0" /><circle cx="665" cy="310" r="0" /><circle cx="700" cy="330" r="0" /><circle cx="540" cy="330" r="0" /><circle cx="610" cy="326" r="0" />
+              </g>
+              <g class="pond-plants" aria-hidden="true">
+                <path d="M452 352 q-8 -34 4 -48 q12 16 6 48" /><path d="M492 354 q-9 -28 2 -42 q13 13 7 42" /><path d="M694 350 q-7 -32 5 -46 q11 15 5 46" />
+              </g>
+              <g class="reeds" aria-hidden="true">
+                <path d="M440 300 v-46" /><ellipse cx="440" cy="250" rx="5" ry="10" fill="#7a5230" />
+                <path d="M712 292 v-38" /><ellipse cx="712" cy="250" rx="5" ry="9" fill="#7a5230" />
+                <path d="M426 306 v-34" /><path d="M722 300 v-30" />
+              </g>
+              <g class="fish" id="runoff-fish" aria-hidden="true">
+                <path d="M496 312 q20 -13 40 0 q-20 13 -40 0 z" /><path d="M534 312 l13 -9 l0 18 z" /><circle cx="504" cy="310" r="1.7" fill="#17342c" />
+                <path d="M580 338 q15 -10 30 0 q-15 10 -30 0 z" /><path d="M608 338 l10 -7 l0 14 z" /><circle cx="586" cy="336" r="1.4" fill="#17342c" />
+                <path d="M646 298 q12 -8 24 0 q-12 8 -24 0 z" /><path d="M668 298 l8 -6 l0 12 z" /><circle cx="651" cy="296" r="1.2" fill="#17342c" />
+              </g>
+              <g class="duck" aria-hidden="true">
+                <ellipse cx="660" cy="276" rx="17" ry="9" fill="#fffdf8" />
+                <path d="M646 274 q-9 2 -12 8 q10 3 15 -1 z" fill="#fffdf8" />
+                <circle cx="672" cy="266" r="7" fill="#fffdf8" />
+                <path d="M678 265 l9 3 l-9 4 z" fill="#e0a33c" />
+                <circle cx="674" cy="264" r="1.4" fill="#17342c" />
+                <ellipse cx="660" cy="284" rx="18" ry="3" fill="#3d7d88" opacity="0.25" />
+              </g>
+              <g class="rain" id="rain-drops" aria-hidden="true"></g>
+              <g class="runoff-flow" aria-hidden="true"><path d="M430 260 C 452 272, 466 282, 484 290" /></g>
+            </svg>
+            <div class="runoff-side">
+              <div class="co2-meter oxygen-meter">
+                <p class="meter-label">Dissolved oxygen</p>
+                <p class="meter-value"><span id="oxygen-value">100</span><span class="meter-unit">%</span></p>
+                <div class="meter-track"><span class="meter-fill" id="oxygen-fill"></span></div>
+              </div>
+              <div class="sim-buttons">
+                <button class="action-button" id="add-fertiliser" type="button">Add fertiliser</button>
+                <button class="action-button" id="make-rain" type="button" disabled>Make it rain</button>
+                <button class="action-button ghost" id="clean-pond" type="button">Clean pond</button>
+              </div>
+              <ol class="runoff-steps" id="runoff-steps">
+                <li data-step="1">Fertiliser adds nitrate to the soil.</li>
+                <li data-step="2">Rain washes nitrate into the pond.</li>
+                <li data-step="3">Algae bloom and block the light.</li>
+                <li data-step="4">Plants die; decomposers multiply and respire.</li>
+                <li data-step="5">Oxygen falls; fish may suffocate.</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="video-panel extended-video" id="extended-video" aria-labelledby="extended-video-title">
+          <div>
+            <p class="section-kicker">VIDEO RECAP · EXTENDED 19.3.2–19.3.3</p>
+            <h3 id="extended-video-title">The nitrogen cycle, step by step</h3>
+            <p>From 2:20 the same IGBioComplete lesson covers decomposition to ammonium, nitrification, nitrogen fixation by lightning and bacteria, nitrate absorption, feeding, deamination and denitrification — the exact Extended bullet points. The clip runs to 4:25.</p>
+            <p><a href="https://www.youtube.com/watch?v=E0ym8J04GQ8&amp;t=140s" target="_blank" rel="noreferrer">Open the full topic 19.3 video · IGBioComplete</a></p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=140&amp;end=265&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the nitrogen cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <section class="plenary-panel extended-plenary" id="plenary-two" aria-labelledby="plenary-two-title">
+          <p class="section-kicker">PART 2 · PLENARY</p>
+          <h3 id="plenary-two-title">Exit ticket · close the loop</h3>
+          <div class="plenary-questions">
+            <details><summary>1 · Describe the route of a nitrogen atom from N₂ in the air to a protein in a bird that eats a plant.</summary><p>Nitrogen-fixing bacteria convert N₂ to ammonium ions; nitrifying bacteria oxidise ammonium to nitrite then nitrate; the plant absorbs nitrate by active transport and makes amino acids, then proteins; the bird eats and digests the protein into amino acids and rebuilds them into its own proteins.</p></details>
+            <details><summary>2 · Explain why waterlogging a field lowers the nitrate available to crops.</summary><p>Waterlogged soil is anaerobic. Nitrifying bacteria need oxygen, so nitrification slows; denitrifying bacteria thrive and convert nitrate to nitrogen gas. Less nitrate remains for the crop.</p></details>
+            <details><summary>3 · State the roles of microorganisms in the nitrogen cycle.</summary><p>Decomposers release ammonium ions from dead matter and urea; nitrifying bacteria oxidise ammonium to nitrite and nitrate; nitrogen-fixing bacteria convert N₂ to ammonium; denitrifying bacteria convert nitrate to N₂ gas.</p></details>
+          </div>
+          <div class="big-picture" aria-labelledby="big-picture-title">
+            <h4 id="big-picture-title">Same pattern, different cast</h4>
+            <div class="compare-grid">
+              <div class="compare-col"><h5>Carbon cycle · Core</h5><ul><li><strong>Main reservoir:</strong> CO₂ in the atmosphere, plus fossil fuels underground.</li><li><strong>Way into life:</strong> photosynthesis.</li><li><strong>Way back:</strong> respiration and combustion.</li><li><strong>Human effect:</strong> burning fossil fuels releases stored carbon fast.</li></ul></div>
+              <div class="compare-col"><h5>Nitrogen cycle · Extended</h5><ul><li><strong>Main reservoir:</strong> N₂ in the atmosphere (78%), unusable directly.</li><li><strong>Way into life:</strong> fixation, then nitrification, then absorption.</li><li><strong>Way back:</strong> denitrification.</li><li><strong>Human effect:</strong> fertiliser and drainage change the nitrate supply.</li></ul></div>
+            </div>
+          </div>
+          <div class="confidence" data-confidence="extended">
+            <p class="confidence-q">How confident are you about the nitrogen cycle?</p>
+            <div class="confidence-options">
+              <button type="button" data-level="secure">I can explain it</button>
+              <button type="button" data-level="almost">Almost there</button>
+              <button type="button" data-level="help">I need help</button>
+            </div>
+            <p class="confidence-reply" aria-live="polite"></p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer id="sources" class="site-footer">
+      <p class="section-kicker">SYLLABUS ALIGNMENT</p>
+      <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.3 “Nutrient cycles” (Core 19.3.1; Supplement 19.3.2–19.3.3). Stop 19 applies Supplement point 20.3.4 on eutrophication.</p>
+      <p><a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer">Open the official Cambridge syllabus PDF</a></p>
+      <p class="footer-note">A single static page. No accounts, no tracking. Images are selected from the supplied lesson slides; diagrams and simulations are drawn in SVG.</p>
+      <a class="back-to-top" href="#top">Back to the top ↑</a>
+    </footer>
+    <script type="module" src="/src/app.js?v=20261210a"></script>
+  </body>
+</html>
