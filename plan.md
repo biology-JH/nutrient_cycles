@@ -35,7 +35,7 @@ A single-page, self-contained lesson site for **Cambridge IGCSE Biology 0610, se
    - Fertiliser runoff lab: add fertiliser, make it rain, watch the algal bloom, plant death, oxygen fall and fish stress.
 6. **Video recaps** — IGBioComplete "Nutrient cycles" split into a Core clip (0:24–2:19) and an Extended clip (2:20–4:25), each with a YouTube fallback and transcript-style summary.
 7. **Plenaries** — a six-question exit ticket for Core and an eight-question exit ticket for Extended, both with reveal-answer details, plus a confidence self-check and a side-by-side carbon/nitrogen comparison.
-8. **Footer** — the 50 px giraffe GIF and “Created by Ms. Joyce Ho” at 24 px sit above the syllabus alignment box; the box is followed by the image credit note and a back-to-top link.
+8. **Footer** — a signature badge with the 50 px giraffe GIF and “Created by Ms. Joyce Ho” at 24 px overlaps the top edge of the syllabus alignment box; the box is followed by the image credit note and a back-to-top link.
 
 ## Interaction design
 

@@ -528,14 +528,15 @@ details[open] { border-color: #789788; }
 .compare-col li { margin-bottom: 0.4rem; font-size: 0.9rem; line-height: 1.4; }
 
 /* ---------- Footer ---------- */
-.site-footer { padding: 2.2rem max(1.2rem, calc((100% - 1240px) / 2)); color: #f7f5ea; background: #102d26; }
+.site-footer { padding: 3.4rem max(1.2rem, calc((100% - 1240px) / 2)) 2.2rem; color: #f7f5ea; background: #102d26; }
 .site-footer .section-kicker { color: #f1c76f; }
 .site-footer a { color: #ffdf9c; font-weight: 600; }
 .footer-note { color: #c9d8ce; font-size: 0.9rem; }
 .back-to-top { display: inline-block; margin-top: 0.5rem; }
-.footer-credit { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.4rem; padding-bottom: 1.2rem; border-bottom: 1px solid rgb(247 245 234 / 18%); }
+.credit-strip { padding: 1.6rem max(1.2rem, calc((100% - 1240px) / 2)) 0; background: var(--paper); }
+.footer-credit { position: relative; z-index: 2; display: flex; align-items: center; gap: 0.8rem; width: fit-content; max-width: 100%; margin: 0 0 -1.7rem; padding: 0.55rem 1.2rem 0.55rem 0.65rem; border: 1px solid #d8d2c2; border-radius: 999px; background: #fffdf8; box-shadow: 0 0.6rem 1.4rem rgb(16 45 38 / 12%); }
 .footer-gif { width: auto; height: 50px; border-radius: 0.55rem; background: #fff; }
-.footer-signature { margin: 0; color: #fff8e7; font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.footer-signature { margin: 0; color: var(--deep); font-family: var(--serif); font-size: 24px; font-weight: 600; }
 
 /* ---------- Reveal & motion ---------- */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -627,7 +628,8 @@ details[open] { border-color: #789788; }
   .flash-img { height: 6rem; }
   .flash-term { font-size: 1.1rem; }
   .match-column:first-child { grid-template-columns: 1fr; }
-  .footer-credit { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .credit-strip { padding: 1rem 1rem 0; }
+  .footer-credit { flex-direction: column; align-items: flex-start; gap: 0.4rem; margin-bottom: -2rem; padding: 0.5rem 0.9rem; }
   .footer-signature { white-space: nowrap; }
   .lab-panel { padding: 0.9rem; }
   .sim-controls { grid-template-columns: 1fr; }

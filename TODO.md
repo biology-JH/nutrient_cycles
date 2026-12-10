@@ -21,7 +21,7 @@
 - [x] Fertiliser runoff lab with rain, algal bloom, plant death, oxygen fall and fish stress.
 - [x] Canvas leaf lab with stomata, CO₂/O₂ particles, limiting-factor sliders, day/night toggle and live uptake graph.
 - [x] Move the Part 1 learning objectives above the key-term table.
-- [x] Add the 50 px giraffe GIF and 24 px “Created by Ms. Joyce Ho” credit, then move the pair above the syllabus alignment box.
+- [x] Add the 50 px giraffe GIF and 24 px “Created by Ms. Joyce Ho” credit, then move the pair into a badge overlapping the top edge of the syllabus alignment box.
 - [x] Add a Wikimedia Commons picture to all 16 flash cards, with a collapsible credits panel and per-image alt text.
 - [x] Scroll-based progress counter and coverage progress.
 - [x] Keyboard support for diagram nodes and labels.
