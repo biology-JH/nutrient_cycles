@@ -18,7 +18,7 @@ A single-page, self-contained lesson site for **Cambridge IGCSE Biology 0610, se
 3. **Part 1 — Core 19.3.1**
    - Starter: "A carbon atom's journey", a five-question branching story with instant feedback.
    - What / Why / How objectives.
-   - Key terms: 16 English–Traditional Chinese pairs in a table, plus a shuffleable flash-card deck.
+   - Key terms: 16 English–Traditional Chinese pairs in a table, plus a shuffleable flash-card deck with a web-sourced picture on every card and a collapsible Wikimedia Commons credits panel.
    - Syllabus coverage panel: official Core/Extended wording, scope tags, stop links and progress per row.
    - Eight teaching stops: overview, photosynthesis, feeding, respiration, decomposition, fossil fuels, combustion, the whole cycle.
 4. **Part 2 — Extended 19.3.2–19.3.3**
@@ -35,7 +35,7 @@ A single-page, self-contained lesson site for **Cambridge IGCSE Biology 0610, se
    - Fertiliser runoff lab: add fertiliser, make it rain, watch the algal bloom, plant death, oxygen fall and fish stress.
 6. **Video recaps** — IGBioComplete "Nutrient cycles" split into a Core clip (0:24–2:19) and an Extended clip (2:20–4:25), each with a YouTube fallback and transcript-style summary.
 7. **Plenaries** — a six-question exit ticket for Core and an eight-question exit ticket for Extended, both with reveal-answer details, plus a confidence self-check and a side-by-side carbon/nitrogen comparison.
-8. **Footer** — syllabus disclaimer, image credit note, back-to-top link, a 50 px giraffe GIF and the credit “Created by Ms. Joyce Ho” at 24 px.
+8. **Footer** — the 50 px giraffe GIF and “Created by Ms. Joyce Ho” at 24 px sit above the syllabus alignment box; the box is followed by the image credit note and a back-to-top link.
 
 ## Interaction design
 

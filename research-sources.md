@@ -88,3 +88,26 @@ Additional web photographs, if added, are recorded here with their source URL an
 - The leaf cross-section, stomata, chloroplasts, CO₂/O₂ particles and uptake graph are original canvas drawings; no third-party image is traced or embedded.
 - The limiting-factor model (light × CO₂, with a 25 °C enzyme optimum) is a teaching simplification, not a quantitative model.
 - The footer giraffe GIF was supplied by the author (`unnamed.gif`) and is stored as `public/ppt-assets/joyce.gif`; the credit reads “Created by Ms. Joyce Ho” at 24 px.
+
+## Flash-card image credits
+
+All 16 flash-card pictures are from Wikimedia Commons. The table records the source file, author and licence shown in the page's credits panel. Images were resized and cropped or padded to a 2:1 card ratio; no other edits were made.
+
+| Term | Source file | Author | Licence |
+| --- | --- | --- | --- |
+| Nutrient cycle | [Forest floor with small mushrooms and a fallen orange maple leaf, Potawatomi State Park, Wisconsin.jpg](https://commons.wikimedia.org/wiki/File:Forest_floor_with_small_mushrooms_and_a_fallen_orange_maple_leaf,_Potawatomi_State_Park,_Wisconsin.jpg) | Z3lvs | CC0 |
+| Carbon cycle | [Carbon cycle-cute diagram.svg](https://commons.wikimedia.org/wiki/File:Carbon_cycle-cute_diagram.svg) | Original: Kevin Saff Vector: FischX | Public domain |
+| Photosynthesis | [Sunlight on a green leaf (India, 2016).jpg](https://commons.wikimedia.org/wiki/File:Sunlight_on_a_green_leaf_(India,_2016).jpg) | Aurr123 | CC BY-SA 4.0 |
+| Respiration | [Cellular Respiration Simple.png](https://commons.wikimedia.org/wiki/File:Cellular_Respiration_Simple.png) | Christinelmiller | CC BY-SA 4.0 |
+| Decomposition | [Labagh Woods Bracket Fungi on Fallen Tree II 2020-05-1816.jpg](https://commons.wikimedia.org/wiki/File:Labagh_Woods_Bracket_Fungi_on_Fallen_Tree_II_2020-05-1816.jpg) | The Other 95% | CC BY-SA 4.0 |
+| Combustion | [Flames of fire burning wood close-up (2026)-bs.jpg](https://commons.wikimedia.org/wiki/File:Flames_of_fire_burning_wood_close-up_(2026)-bs.jpg) | Minja Klarić | CC BY-SA 4.0 |
+| Fossil fuel | [Anthracite (coal).jpg](https://commons.wikimedia.org/wiki/File:Anthracite_(coal).jpg) | ILoveAllTrees | CC BY-SA 4.0 |
+| Stomata | [Upper epidermal stomata of a melon leaf with powdery mildew.jpg](https://commons.wikimedia.org/wiki/File:Upper_epidermal_stomata_of_a_melon_leaf_with_powdery_mildew.jpg) | Tian, M.; Yu, R.; Yang, W,; Guo, S.; Liu, S.; Du, H.; Liang, J.; Zhang, X. | CC BY 4.0 |
+| Nitrogen cycle | [The Nitrogen Cycle.png](https://commons.wikimedia.org/wiki/File:The_Nitrogen_Cycle.png) | Roseramona | CC BY-SA 3.0 |
+| Nitrogen fixation | [Nitrogen-fixing nodules in the roots of legumes..JPG](https://commons.wikimedia.org/wiki/File:Nitrogen-fixing_nodules_in_the_roots_of_legumes..JPG) | Terraprima | CC BY-SA 3.0 |
+| Nitrification | [Aquarium-NitrogenCycle.svg](https://commons.wikimedia.org/wiki/File:Aquarium-NitrogenCycle.svg) | Original: Lukas3 Vector: Mouagip | CC BY 2.5 |
+| Denitrification | [Waterlogged field beside The Montgomery Canal - geograph.org.uk - 651058.jpg](https://commons.wikimedia.org/wiki/File:Waterlogged_field_beside_The_Montgomery_Canal_-_geograph.org.uk_-_651058.jpg) | John Haynes | CC BY-SA 2.0 |
+| Ammonium ion | [Ammonium-3D-balls.png](https://commons.wikimedia.org/wiki/File:Ammonium-3D-balls.png) | Benjah-bmm27 | Public domain |
+| Nitrate ion | [Nitrate ion resonance structures.png](https://commons.wikimedia.org/wiki/File:Nitrate_ion_resonance_structures.png) | Pngbot | CC BY-SA 3.0 |
+| Deamination | [Human Liver (NIH BioArt 230).png](https://commons.wikimedia.org/wiki/File:Human_Liver_(NIH_BioArt_230).png) | Courtesy of NIAID Ryan Kissinger | Public domain |
+| Eutrophication | [Algal bloom in Lake Erie, Kelley's Island (8740853803).jpg](https://commons.wikimedia.org/wiki/File:Algal_bloom_in_Lake_Erie,_Kelley%27s_Island_(8740853803).jpg) | NOAA Great Lakes Environmental Research Laboratory | CC BY-SA 2.0 |

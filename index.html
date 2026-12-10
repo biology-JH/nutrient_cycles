@@ -90,7 +90,7 @@
         <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
           <div class="section-heading">
             <p class="section-kicker">A QUICK LANGUAGE GUIDE</p>
-            <h3 id="glossary-title">16 key terms · English and 繁體中文</h3>
+            <h3 id="glossary-title">16 key terms · English and <span class="zh" lang="zh-Hant">繁體中文</span></h3>
             <p>Read across each row: English term, Traditional Chinese, English term, Traditional Chinese. Then flip the cards below to test yourself.</p>
           </div>
           <div class="glossary-scroll" tabindex="0" aria-label="Scrollable four-column key-term table">
@@ -104,6 +104,10 @@
             <button class="mini-button" id="shuffle-terms" type="button">Shuffle the deck</button>
           </div>
           <div class="flash-deck" id="flash-deck"></div>
+          <details class="flash-credits">
+            <summary>Image credits · Wikimedia Commons</summary>
+            <ul id="flash-credit-list"></ul>
+          </details>
           <p class="translation-note">More terms appear beside the stops: protein 蛋白質 · amino acid 氨基酸 · chlorophyll 葉綠素 · active transport 主動運輸 · root nodule 根瘤 · urea 尿素 · microorganism 微生物 · algal bloom 藻華.</p>
         </section>
 
@@ -724,15 +728,15 @@
     </main>
 
     <footer id="sources" class="site-footer">
-      <p class="section-kicker">SYLLABUS ALIGNMENT</p>
-      <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.3 “Nutrient cycles” (Core 19.3.1; Supplement 19.3.2–19.3.3). Stop 19 applies Supplement point 20.3.4 on eutrophication.</p>
-      <p><a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer">Open the official Cambridge syllabus PDF</a></p>
-      <p class="footer-note">A single static page. No accounts, no tracking. Images are selected from the supplied lesson slides; diagrams are drawn in SVG and the simulations run on canvas.</p>
-      <a class="back-to-top" href="#top">Back to the top ↑</a>
       <div class="footer-credit">
         <img class="footer-gif" src="/ppt-assets/joyce.gif" alt="Cartoon giraffe taking a selfie" width="50" height="50" />
         <p class="footer-signature">Created by Ms. Joyce Ho</p>
       </div>
+      <p class="section-kicker">SYLLABUS ALIGNMENT</p>
+      <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.3 “Nutrient cycles” (Core 19.3.1; Supplement 19.3.2–19.3.3). Stop 19 applies Supplement point 20.3.4 on eutrophication.</p>
+      <p><a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer">Open the official Cambridge syllabus PDF</a></p>
+      <p class="footer-note">A single static page. No accounts, no tracking. Lesson images come from the supplied slides; flash-card pictures come from Wikimedia Commons (credits above); diagrams are drawn in SVG and the simulations run on canvas.</p>
+      <a class="back-to-top" href="#top">Back to the top ↑</a>
     </footer>
     <script type="module" src="/src/app.js?v=20261210a"></script>
   </body>

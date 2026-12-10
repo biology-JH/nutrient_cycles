@@ -2,22 +2,22 @@
 // Text in [[double brackets]] is rendered as Traditional Chinese.
 
 export const keyTerms = [
-  { en: 'Nutrient cycle', zh: '養分循環', hint: 'The recycling of elements between organisms and the environment.' },
-  { en: 'Carbon cycle', zh: '碳循環', hint: 'The pathways carbon takes through living things, the air and rocks.' },
-  { en: 'Photosynthesis', zh: '光合作用', hint: 'Light energy fixes CO₂ into glucose in chloroplasts.' },
-  { en: 'Respiration', zh: '呼吸作用', hint: 'Glucose is broken down to release energy, CO₂ and water.' },
-  { en: 'Decomposition', zh: '分解作用', hint: 'Bacteria and fungi break down dead matter and waste.' },
-  { en: 'Combustion', zh: '燃燒', hint: 'Burning fuel in oxygen releases carbon dioxide.' },
-  { en: 'Fossil fuel', zh: '化石燃料', hint: 'Coal, oil or gas formed from buried remains over millions of years.' },
-  { en: 'Stomata', zh: '氣孔', hint: 'Pores in a leaf that let carbon dioxide diffuse in.' },
-  { en: 'Nitrogen cycle', zh: '氮循環', hint: 'The pathways nitrogen takes between air, soil and organisms.' },
-  { en: 'Nitrogen fixation', zh: '固氮作用', hint: 'N₂ is converted into ammonium ions or nitrate.' },
-  { en: 'Nitrification', zh: '硝化作用', hint: 'Ammonium is oxidised to nitrite, then to nitrate.' },
-  { en: 'Denitrification', zh: '脫氮作用', hint: 'Nitrate is converted back to nitrogen gas.' },
-  { en: 'Ammonium ion', zh: '銨離子', hint: 'NH₄⁺ — released by decomposers, oxidised by nitrifying bacteria.' },
-  { en: 'Nitrate ion', zh: '硝酸根離子', hint: 'NO₃⁻ — the form plant roots absorb.' },
-  { en: 'Deamination', zh: '脫氨基作用', hint: 'The liver removes the amino group from excess amino acids.' },
-  { en: 'Eutrophication', zh: '優養化', hint: 'Nitrate runoff causes an algal bloom and oxygen loss.' }
+  { en: 'Nutrient cycle', zh: '養分循環', hint: 'The recycling of elements between organisms and the environment.', img: "/ppt-assets/flash/nutrient-cycle.jpg", alt: "Leaf litter and fallen leaves on a forest floor", credit: "Z3lvs \u00b7 CC0", creditUrl: "https://commons.wikimedia.org/wiki/File:Forest_floor_with_small_mushrooms_and_a_fallen_orange_maple_leaf,_Potawatomi_State_Park,_Wisconsin.jpg" },
+  { en: 'Carbon cycle', zh: '碳循環', hint: 'The pathways carbon takes through living things, the air and rocks.', img: "/ppt-assets/flash/carbon-cycle.jpg", alt: "A cartoon diagram of the carbon cycle", credit: "Original: Kevin Saff Vector: FischX \u00b7 Public domain", creditUrl: "https://commons.wikimedia.org/wiki/File:Carbon_cycle-cute_diagram.svg" },
+  { en: 'Photosynthesis', zh: '光合作用', hint: 'Light energy fixes CO₂ into glucose in chloroplasts.', img: "/ppt-assets/flash/photosynthesis.jpg", alt: "Sunlight falling on green leaves", credit: "Aurr123 \u00b7 CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Sunlight_on_a_green_leaf_(India,_2016).jpg" },
+  { en: 'Respiration', zh: '呼吸作用', hint: 'Glucose is broken down to release energy, CO₂ and water.', img: "/ppt-assets/flash/respiration.jpg", alt: "The word equation for cellular respiration", credit: "Christinelmiller \u00b7 CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Cellular_Respiration_Simple.png" },
+  { en: 'Decomposition', zh: '分解作用', hint: 'Bacteria and fungi break down dead matter and waste.', img: "/ppt-assets/flash/decomposition.jpg", alt: "Bracket fungi breaking down a fallen log", credit: "The Other 95% \u00b7 CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Labagh_Woods_Bracket_Fungi_on_Fallen_Tree_II_2020-05-1816.jpg" },
+  { en: 'Combustion', zh: '燃燒', hint: 'Burning fuel in oxygen releases carbon dioxide.', img: "/ppt-assets/flash/combustion.jpg", alt: "A match burning with a bright flame", credit: "Minja Klari\u0107 \u00b7 CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Flames_of_fire_burning_wood_close-up_(2026)-bs.jpg" },
+  { en: 'Fossil fuel', zh: '化石燃料', hint: 'Coal, oil or gas formed from buried remains over millions of years.', img: "/ppt-assets/flash/fossil-fuel.jpg", alt: "Lumps of black anthracite coal", credit: "ILoveAllTrees \u00b7 CC BY-SA 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Anthracite_(coal).jpg" },
+  { en: 'Stomata', zh: '氣孔', hint: 'Pores in a leaf that let carbon dioxide diffuse in.', img: "/ppt-assets/flash/stomata.jpg", alt: "Microscope view of stomata in a leaf epidermis", credit: "Tian, M.; Yu, R.; Yang, W,; Guo, S.; Liu, S.; Du, H.; Liang, J.; Zhang, X. \u00b7 CC BY 4.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Upper_epidermal_stomata_of_a_melon_leaf_with_powdery_mildew.jpg" },
+  { en: 'Nitrogen cycle', zh: '氮循環', hint: 'The pathways nitrogen takes between air, soil and organisms.', img: "/ppt-assets/flash/nitrogen-cycle.jpg", alt: "A diagram of the nitrogen cycle in soil", credit: "Roseramona \u00b7 CC BY-SA 3.0", creditUrl: "https://commons.wikimedia.org/wiki/File:The_Nitrogen_Cycle.png" },
+  { en: 'Nitrogen fixation', zh: '固氮作用', hint: 'N₂ is converted into ammonium ions or nitrate.', img: "/ppt-assets/flash/nitrogen-fixation.jpg", alt: "Root nodules on a legume plant", credit: "Terraprima \u00b7 CC BY-SA 3.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Nitrogen-fixing_nodules_in_the_roots_of_legumes..JPG" },
+  { en: 'Nitrification', zh: '硝化作用', hint: 'Ammonium is oxidised to nitrite, then to nitrate.', img: "/ppt-assets/flash/nitrification.jpg", alt: "A diagram showing nitrification in soil and water", credit: "Original: Lukas3 Vector: Mouagip \u00b7 CC BY 2.5", creditUrl: "https://commons.wikimedia.org/wiki/File:Aquarium-NitrogenCycle.svg" },
+  { en: 'Denitrification', zh: '脫氮作用', hint: 'Nitrate is converted back to nitrogen gas.', img: "/ppt-assets/flash/denitrification.jpg", alt: "A waterlogged field where soil oxygen is low", credit: "John Haynes \u00b7 CC BY-SA 2.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Waterlogged_field_beside_The_Montgomery_Canal_-_geograph.org.uk_-_651058.jpg" },
+  { en: 'Ammonium ion', zh: '銨離子', hint: 'NH₄⁺ — released by decomposers, oxidised by nitrifying bacteria.', img: "/ppt-assets/flash/ammonium-ion.jpg", alt: "A ball-and-stick model of the ammonium ion", credit: "Benjah-bmm27 \u00b7 Public domain", creditUrl: "https://commons.wikimedia.org/wiki/File:Ammonium-3D-balls.png" },
+  { en: 'Nitrate ion', zh: '硝酸根離子', hint: 'NO₃⁻ — the form plant roots absorb.', img: "/ppt-assets/flash/nitrate-ion.jpg", alt: "Resonance structures of the nitrate ion", credit: "Pngbot \u00b7 CC BY-SA 3.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Nitrate_ion_resonance_structures.png" },
+  { en: 'Deamination', zh: '脫氨基作用', hint: 'The liver removes the amino group from excess amino acids.', img: "/ppt-assets/flash/deamination.jpg", alt: "A simple illustration of the human liver", credit: "Courtesy of NIAID Ryan Kissinger \u00b7 Public domain", creditUrl: "https://commons.wikimedia.org/wiki/File:Human_Liver_(NIH_BioArt_230).png" },
+  { en: 'Eutrophication', zh: '優養化', hint: 'Nitrate runoff causes an algal bloom and oxygen loss.', img: "/ppt-assets/flash/eutrophication.jpg", alt: "A green algal bloom on a lake", credit: "NOAA Great Lakes Environmental Research Laboratory \u00b7 CC BY-SA 2.0", creditUrl: "https://commons.wikimedia.org/wiki/File:Algal_bloom_in_Lake_Erie,_Kelley%27s_Island_(8740853803).jpg" }
 ];
 
 export const corePoints = [

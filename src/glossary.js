@@ -14,10 +14,26 @@ export function buildGlossary(terms) {
   function renderDeck() {
     deck.innerHTML = shuffle(terms).map((term) => `<button class="flash-card" type="button" aria-pressed="false" aria-label="${esc(term.en)} — flip for the Traditional Chinese term">
       <span class="flash-inner">
-        <span class="flash-face front"><span class="flash-term">${esc(term.en)}</span><small>${esc(term.hint)}</small></span>
-        <span class="flash-face back" lang="zh-Hant"><span class="flash-term">${esc(term.zh)}</span><small>${esc(term.en)}</small></span>
+        <span class="flash-face front">
+          <img class="flash-img" src="${esc(term.img)}" alt="${esc(term.alt)}" loading="lazy" width="480" height="240" />
+          <span class="flash-body">
+            <span class="flash-term">${esc(term.en)}</span>
+            <small>${esc(term.hint)}</small>
+          </span>
+        </span>
+        <span class="flash-face back" lang="zh-Hant">
+          <span class="flash-body back-body">
+            <span class="flash-term">${esc(term.zh)}</span>
+            <small>${esc(term.en)}</small>
+          </span>
+        </span>
       </span>
     </button>`).join('');
+  }
+
+  const creditList = document.querySelector('#flash-credit-list');
+  if (creditList) {
+    creditList.innerHTML = terms.map((term) => `<li><a href="${esc(term.creditUrl)}" target="_blank" rel="noreferrer">${esc(term.en)}</a><span>${esc(term.credit)}</span></li>`).join('');
   }
 
   deck.addEventListener('click', (event) => {
