@@ -39,8 +39,8 @@
 
 - [x] Upload the lesson logo and point `app.config.ts` at it.
 - [x] Document the syllabus audit, video check and image sources.
-- [ ] Create the GitHub repository `biology-JH/nutrient_cycles` and push `main`.
-- [ ] Connect the repository to Vercel and confirm the production URL.
+- [x] Create the public GitHub repository `biology-JH/nutrient_cycles` and push `main`.
+- [ ] Connect the repository to Vercel and confirm the production URL (optional next step).
 
 ## Ideas for a later revision
 
