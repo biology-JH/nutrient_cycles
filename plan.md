@@ -28,13 +28,14 @@ A single-page, self-contained lesson site for **Cambridge IGCSE Biology 0610, se
    - Stop 19: eutrophication as an application.
 5. **Labs**
    - Carbon cycle simulator: sunlight, plants, animals and burning sliders; live CO₂ meter and line chart; day/night toggle; animated carbon particles along six pathways.
+   - Leaf lab (canvas): animated leaf cross-section with stomata that open and close, CO₂ and O₂ particles, light beams, and a live uptake trace; light, CO₂ and temperature sliders expose limiting factors; day/night toggle.
    - Build the carbon cycle: six numbered gaps on a ring, six process chips, arrow-by-arrow feedback.
    - Nitrogen explorer: clickable diagram of all eight Extended processes, with soil-condition toggle (drained/aerobic vs waterlogged/anaerobic) and a live nitrate readout.
    - Microbe match: four roles plus a deliberate "lightning" trap to test 19.3.3.
    - Fertiliser runoff lab: add fertiliser, make it rain, watch the algal bloom, plant death, oxygen fall and fish stress.
 6. **Video recaps** — IGBioComplete "Nutrient cycles" split into a Core clip (0:24–2:19) and an Extended clip (2:20–4:25), each with a YouTube fallback and transcript-style summary.
 7. **Plenaries** — a six-question exit ticket for Core and an eight-question exit ticket for Extended, both with reveal-answer details, plus a confidence self-check and a side-by-side carbon/nitrogen comparison.
-8. **Footer** — syllabus disclaimer, image credit note and back-to-top link.
+8. **Footer** — syllabus disclaimer, image credit note, back-to-top link, a 50 px giraffe GIF and the credit “Created by Ms. Joyce Ho” at 24 px.
 
 ## Interaction design
 

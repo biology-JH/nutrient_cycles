@@ -4,6 +4,7 @@ import { buildGlossary } from './glossary.js';
 import { createJourney } from './journey.js';
 import { initCarbonLab, initCycleBuilder } from './carbon.js';
 import { initNitrogenExplorer, initMicrobeMatch, initRunoffLab } from './nitrogen.js';
+import { initLeafLab } from './leaf.js';
 import { reducedMotion } from './ui.js';
 
 renderPoints(corePoints, extendedPoints);
@@ -23,6 +24,7 @@ createJourney(
 );
 
 initCarbonLab();
+initLeafLab();
 initCycleBuilder();
 initNitrogenExplorer();
 initMicrobeMatch();

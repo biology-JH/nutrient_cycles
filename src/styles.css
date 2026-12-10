@@ -304,6 +304,15 @@ details[open] { border-color: #789788; }
 .meter-trend.is-up { color: var(--coral); }
 .meter-trend.is-down { color: #2f6a3f; }
 #co2-chart { width: 100%; height: auto; border: 1px solid #d5e0d3; border-radius: 0.7rem; background: #fff; }
+.leaf-stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(290px, 0.7fr); gap: 1.2rem; align-items: start; margin-top: 1.2rem; }
+.leaf-frame { background: #eaf4e4; border-color: #9fbf95; }
+.leaf-scroll { overflow: hidden; }
+.leaf-swipe { display: none; margin: 0.5rem 0.8rem 0.7rem; color: var(--muted); font-size: 0.85rem; font-weight: 700; }
+.leaf-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1rem; }
+#leaf-canvas { display: block; width: 100%; height: auto; aspect-ratio: 960 / 560; }
+.leaf-panel .sim-side { justify-content: flex-start; }
+.leaf-panel .sim-buttons { margin-top: auto; }
+.leaf-panel .meter-fill { background: linear-gradient(90deg, #4f8a62, #9cc97f); transition: width 0.25s ease; }
 .sim-frame .sim-reading { margin: 0.9rem 0 0; }
 .sim-reading { margin: 0; padding: 0.7rem 0.8rem; border-radius: 0.7rem; background: #f7f3e7; font-size: 0.9rem; line-height: 1.4; }
 .sim-buttons { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: auto; }
@@ -515,6 +524,9 @@ details[open] { border-color: #789788; }
 .site-footer a { color: #ffdf9c; font-weight: 600; }
 .footer-note { color: #c9d8ce; font-size: 0.9rem; }
 .back-to-top { display: inline-block; margin-top: 0.5rem; }
+.footer-credit { display: flex; align-items: center; gap: 0.8rem; margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid rgb(247 245 234 / 18%); }
+.footer-gif { width: auto; height: 50px; border-radius: 0.55rem; background: #fff; }
+.footer-signature { margin: 0; color: #fff8e7; font-family: var(--serif); font-size: 24px; font-weight: 600; }
 
 /* ---------- Reveal & motion ---------- */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -552,6 +564,10 @@ details[open] { border-color: #789788; }
   .card-visual { grid-template-columns: 1fr; }
   .card-visual .image-frame { max-width: 760px; }
   .runoff-stage { grid-template-columns: 1fr; }
+  .leaf-stage { grid-template-columns: 1fr; }
+  .leaf-scroll { overflow-x: auto; }
+  #leaf-canvas { min-width: 680px; }
+  .leaf-swipe { display: block; }
   .match-board { gap: 0.8rem; }
 }
 
@@ -600,6 +616,8 @@ details[open] { border-color: #789788; }
   .flash-card { height: 8rem; }
   .flash-term { font-size: 1.1rem; }
   .match-column:first-child { grid-template-columns: 1fr; }
+  .footer-credit { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .footer-signature { white-space: nowrap; }
   .lab-panel { padding: 0.9rem; }
   .sim-controls { grid-template-columns: 1fr; }
   .notice-list { grid-template-columns: 1fr; }

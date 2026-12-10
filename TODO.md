@@ -19,6 +19,9 @@
 - [x] Nitrogen explorer with eight clickable processes, soil-condition toggle and nitrate readout.
 - [x] Microbe match with four roles and a lightning trap.
 - [x] Fertiliser runoff lab with rain, algal bloom, plant death, oxygen fall and fish stress.
+- [x] Canvas leaf lab with stomata, CO₂/O₂ particles, limiting-factor sliders, day/night toggle and live uptake graph.
+- [x] Move the Part 1 learning objectives above the key-term table.
+- [x] Add the 50 px giraffe GIF and 24 px “Created by Ms. Joyce Ho” credit at the end of the footer.
 - [x] Scroll-based progress counter and coverage progress.
 - [x] Keyboard support for diagram nodes and labels.
 
@@ -33,6 +36,8 @@
 - [x] Fix mobile horizontal overflow at 360, 390 and 820 px.
 - [x] Turn the mobile builder into a numbered list with chips first.
 - [x] Make the nitrogen diagram pan horizontally on mobile with a visible hint.
+- [x] Make the leaf canvas pan horizontally on mobile with a visible hint.
+- [x] Re-check horizontal overflow at 360, 390, 820 and 1440 px after the new lab.
 - [x] Verify no JavaScript errors in Chromium.
 
 ## Publishing

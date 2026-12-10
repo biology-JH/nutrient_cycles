@@ -77,6 +77,16 @@
           </figure>
         </section>
 
+        <section class="objectives-panel" aria-labelledby="objectives-one-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · CORE 19.3.1</p>
+          <h3 id="objectives-one-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Describe the carbon cycle, limited to photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</p></div>
+            <div><h4>Why</h4><p>Explain why carbon must be recycled so organisms can keep building molecules — and what happens when stored carbon is released.</p></div>
+            <div><h4>How</h4><p>Trace a carbon atom, label the six processes on a cycle diagram, and model how daylight, plants and burning change atmospheric CO₂.</p></div>
+          </div>
+        </section>
+
         <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
           <div class="section-heading">
             <p class="section-kicker">A QUICK LANGUAGE GUIDE</p>
@@ -95,16 +105,6 @@
           </div>
           <div class="flash-deck" id="flash-deck"></div>
           <p class="translation-note">More terms appear beside the stops: protein 蛋白質 · amino acid 氨基酸 · chlorophyll 葉綠素 · active transport 主動運輸 · root nodule 根瘤 · urea 尿素 · microorganism 微生物 · algal bloom 藻華.</p>
-        </section>
-
-        <section class="objectives-panel" aria-labelledby="objectives-one-title">
-          <p class="section-kicker">LEARNING OBJECTIVES · CORE 19.3.1</p>
-          <h3 id="objectives-one-title">What · Why · How</h3>
-          <div class="objective-triad">
-            <div><h4>What</h4><p>Describe the carbon cycle, limited to photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</p></div>
-            <div><h4>Why</h4><p>Explain why carbon must be recycled so organisms can keep building molecules — and what happens when stored carbon is released.</p></div>
-            <div><h4>How</h4><p>Trace a carbon atom, label the six processes on a cycle diagram, and model how daylight, plants and burning change atmospheric CO₂.</p></div>
-          </div>
         </section>
 
         <section class="coverage-panel" id="coverage" aria-labelledby="coverage-title">
@@ -329,6 +329,51 @@
           </ul>
         </section>
 
+        <section class="lab-panel leaf-panel" id="leaf-lab" aria-labelledby="leaf-lab-title">
+          <div class="lab-heading">
+            <p class="section-kicker">CANVAS SIMULATION · THE CARBON LINK</p>
+            <h3 id="leaf-lab-title">Leaf lab: how fast is carbon removed?</h3>
+            <p>Photosynthesis is the process that takes carbon dioxide out of the air. Move the sliders and watch the stomata, the chloroplasts and the CO₂ trace. At night the stomata close, uptake stops, and respiration becomes the only carbon flux you can see.</p>
+          </div>
+          <div class="leaf-stage">
+            <div class="sim-frame leaf-frame">
+              <div class="leaf-scroll">
+              <canvas id="leaf-canvas" width="960" height="560" role="img" aria-label="Animated leaf cross-section taking carbon dioxide in through a stoma and releasing oxygen, with a live carbon dioxide uptake graph">
+                Your browser does not support the canvas element. The leaf takes in carbon dioxide through its stomata and releases oxygen during photosynthesis.
+              </canvas>
+              </div>
+              <p class="leaf-swipe">Swipe the leaf to see the whole cross-section →</p>
+            </div>
+            <div class="sim-side">
+              <div class="co2-meter">
+                <p class="meter-label">CO₂ removed</p>
+                <p class="meter-value"><span id="leaf-rate">0</span><span class="meter-unit">units/min</span></p>
+                <div class="meter-track"><span class="meter-fill" id="leaf-meter"></span></div>
+                <p class="meter-trend" id="leaf-limit">Adjust the sliders</p>
+              </div>
+              <p class="sim-reading" id="leaf-reading">The leaf is using light and carbon dioxide to make glucose, and releasing oxygen as a by-product.</p>
+            </div>
+          </div>
+          <div class="leaf-actions">
+            <button class="action-button" id="leaf-day" type="button" aria-pressed="false">Switch to night</button>
+            <button class="action-button ghost" id="leaf-reset" type="button">Reset</button>
+          </div>
+          <div class="sim-controls" role="group" aria-label="Leaf lab controls">
+            <div class="control">
+              <label for="leaf-light">Light intensity <output id="leaf-light-out" for="leaf-light">70%</output></label>
+              <input id="leaf-light" type="range" min="0" max="100" step="1" value="70" />
+            </div>
+            <div class="control">
+              <label for="leaf-co2">Carbon dioxide <output id="leaf-co2-out" for="leaf-co2">60%</output></label>
+              <input id="leaf-co2" type="range" min="0" max="100" step="1" value="60" />
+            </div>
+            <div class="control">
+              <label for="leaf-temp">Temperature <output id="leaf-temp-out" for="leaf-temp">25°C</output></label>
+              <input id="leaf-temp" type="range" min="5" max="40" step="1" value="25" />
+            </div>
+          </div>
+        </section>
+
         <section class="lab-panel builder-panel" id="carbon-builder" aria-labelledby="carbon-builder-title">
           <div class="lab-heading">
             <p class="section-kicker">INTERACTIVE EXERCISE · CORE 19.3.1</p>
@@ -359,7 +404,7 @@
             <p><a href="https://www.youtube.com/watch?v=E0ym8J04GQ8&amp;t=24s" target="_blank" rel="noreferrer">Open the full topic 19.3 video · IGBioComplete</a></p>
           </div>
           <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=24&amp;end=139&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the carbon cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=24&amp;end=139&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the carbon cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share; compute-pressure" allowfullscreen></iframe>
           </div>
         </section>
 
@@ -646,7 +691,7 @@
             <p><a href="https://www.youtube.com/watch?v=E0ym8J04GQ8&amp;t=140s" target="_blank" rel="noreferrer">Open the full topic 19.3 video · IGBioComplete</a></p>
           </div>
           <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=140&amp;end=265&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the nitrogen cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+            <iframe src="https://www.youtube-nocookie.com/embed/E0ym8J04GQ8?start=140&amp;end=265&amp;rel=0" title="Cambridge IGCSE Biology 0610 topic 19.3: the nitrogen cycle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share; compute-pressure" allowfullscreen></iframe>
           </div>
         </section>
 
@@ -682,8 +727,12 @@
       <p class="section-kicker">SYLLABUS ALIGNMENT</p>
       <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.3 “Nutrient cycles” (Core 19.3.1; Supplement 19.3.2–19.3.3). Stop 19 applies Supplement point 20.3.4 on eutrophication.</p>
       <p><a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer">Open the official Cambridge syllabus PDF</a></p>
-      <p class="footer-note">A single static page. No accounts, no tracking. Images are selected from the supplied lesson slides; diagrams and simulations are drawn in SVG.</p>
+      <p class="footer-note">A single static page. No accounts, no tracking. Images are selected from the supplied lesson slides; diagrams are drawn in SVG and the simulations run on canvas.</p>
       <a class="back-to-top" href="#top">Back to the top ↑</a>
+      <div class="footer-credit">
+        <img class="footer-gif" src="/ppt-assets/joyce.gif" alt="Cartoon giraffe taking a selfie" width="50" height="50" />
+        <p class="footer-signature">Created by Ms. Joyce Ho</p>
+      </div>
     </footer>
     <script type="module" src="/src/app.js?v=20261210a"></script>
   </body>

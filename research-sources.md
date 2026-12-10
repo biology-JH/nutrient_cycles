@@ -82,3 +82,9 @@ All photographs and diagrams in `public/ppt-assets/` are extracted from the user
 - `algal-bloom.jpg` — slide 28 (eutrophication)
 
 Additional web photographs, if added, are recorded here with their source URL and licence.
+
+## Leaf lab and footer credit
+
+- The leaf cross-section, stomata, chloroplasts, CO₂/O₂ particles and uptake graph are original canvas drawings; no third-party image is traced or embedded.
+- The limiting-factor model (light × CO₂, with a 25 °C enzyme optimum) is a teaching simplification, not a quantitative model.
+- The footer giraffe GIF was supplied by the author (`unnamed.gif`) and is stored as `public/ppt-assets/joyce.gif`; the credit reads “Created by Ms. Joyce Ho” at 24 px.
